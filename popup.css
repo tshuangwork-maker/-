@@ -37,11 +37,33 @@ h1 {
   gap: 8px;
 }
 
+.category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
 .category-title {
   margin: 0;
   font-size: 14px;
   font-weight: 700;
   color: #111827;
+}
+
+.close-group-btn {
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.close-group-btn:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
 }
 
 .tab-list {
@@ -58,6 +80,13 @@ h1 {
   border: 1px solid #e5e7eb;
   border-radius: 10px;
   padding: 8px 10px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tab-item:hover {
+  background: #f9fafb;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
 }
 
 .tab-title {
