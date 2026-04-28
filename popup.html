@@ -9,11 +9,11 @@
   <body>
     <main class="popup">
       <h1>Tab Organizer</h1>
-      <!-- 用来显示当前标签页总数量 -->
-      <p id="tab-count">标签总数：加载中...</p>
+      <!-- 用来显示当前标签页总数量（避免和 tag 混淆） -->
+      <p id="tab-count">标签页总数：加载中...</p>
 
-      <!-- 用来放置所有标签页列表 -->
-      <ul id="tab-list"></ul>
+      <!-- 分类后的标签页会渲染到这里 -->
+      <div id="tab-groups"></div>
     </main>
 
     <script src="popup.js"></script>
